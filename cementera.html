@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reclutamiento - Block Factory USA</title>
+
+<style>
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background:#f4f6f9;
+}
+
+.main-container{
+    display:flex;
+    flex-wrap:wrap;
+    min-height:100vh;
+}
+
+/* FORMULARIO */
+.form-section{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:40px;
+    background:white;
+}
+
+.form-box{
+    width:420px;
+}
+
+.form-box h2{
+    margin-bottom:5px;
+}
+
+.form-box p{
+    color:gray;
+    margin-bottom:20px;
+}
+
+label{
+    font-weight:bold;
+    display:block;
+    margin-top:10px;
+}
+
+input, select, textarea{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+
+input:focus, select:focus, textarea:focus{
+    outline:none;
+    border-color:#0d6efd;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    margin-top:20px;
+    background:#0d6efd;
+    color:white;
+    border:none;
+    border-radius:6px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#084298;
+}
+
+/* SECCIÓN IMAGEN */
+.image-section{
+    flex:1;
+    background:#1f2937;
+    color:white;
+    padding:40px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.image-section img{
+    width:100%;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+.description{
+    font-size:14px;
+    line-height:1.6;
+    text-align:justify;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .main-container{
+        flex-direction:column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="main-container">
+
+    <!-- FORMULARIO -->
+    <div class="form-section">
+        <div class="form-box">
+            <h2>Solicitud de Empleo</h2>
+            <p>Block Factory USA - Departamento de Reclutamiento</p>
+
+            <form>
+                <label>Nombre Completo</label>
+                <input type="text" required>
+
+                <label>País de Residencia</label>
+                <input type="text" required>
+
+                <label>Documento de Identificación</label>
+                <input type="text" required>
+
+                <label>Edad</label>
+                <input type="number" required>
+
+                <label>Teléfono</label>
+                <input type="tel" required>
+
+                <label>Correo Electrónico</label>
+                <input type="email" required>
+
+                <label>¿Tiene experiencia en construcción?</label>
+                <select required>
+                    <option value="">Seleccione</option>
+                    <option>Sí</option>
+                    <option>No</option>
+                </select>
+
+                <label>Experiencia Laboral</label>
+                <textarea rows="3"></textarea>
+
+                <button type="submit">Enviar Solicitud</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- IMAGEN Y DESCRIPCIÓN -->
+    <div class="image-section">
+        <img src="98849ca145062ae7ed7d5691c6784838.jpg" alt="Construcción industrial">
+
+        <div class="description">
+            Block Factory USA es una empresa líder en la fabricación y distribución de bloques estructurales de alta resistencia para proyectos de construcción industrial, comercial y residencial en todo el territorio de los Estados Unidos. Con más de 20 años de experiencia en el sector, nuestra compañía se ha consolidado como un referente en calidad, innovación y compromiso con el desarrollo sostenible. Nuestra planta principal cuenta con tecnología de última generación, maquinaria automatizada y estrictos controles de calidad que garantizan productos duraderos, seguros y certificados bajo normas internacionales.
+
+            Nuestro equipo está conformado por profesionales altamente capacitados en ingeniería, producción, logística y seguridad industrial, quienes trabajan de manera coordinada para asegurar eficiencia operativa y cumplimiento en cada proyecto. En Block Factory USA creemos firmemente en el valor del trabajo en equipo, la responsabilidad y el crecimiento profesional continuo. Por ello, brindamos oportunidades laborales estables, capacitación constante y un ambiente seguro para todos nuestros colaboradores.
+
+            Estamos comprometidos con la innovación, implementando procesos de producción responsables con el medio ambiente y optimizando el uso de recursos naturales. Además, fomentamos una cultura organizacional basada en la ética, la transparencia y la igualdad de oportunidades, garantizando un entorno inclusivo y respetuoso. Nuestra misión es contribuir al desarrollo de infraestructura sólida y confiable que impulse el progreso de las comunidades donde operamos.
+
+            Si estás buscando formar parte de una empresa sólida, con visión de futuro y oportunidades reales de crecimiento profesional en el sector de la construcción, te invitamos a completar el formulario y unirte a nuestro equipo de trabajo.
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
